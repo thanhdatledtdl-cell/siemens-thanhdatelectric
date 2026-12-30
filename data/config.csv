@@ -1,0 +1,16 @@
+Khoa,Gia_tri
+DOMAIN,siemens.thanhdatelectric.com
+BRAND,Siemens
+HOTLINE,0919931213
+HOTLINE_PHU,0986474671
+EMAIL_CHU,thanhdatledtdl@gmail.com
+SHEET_DB_NAME,WEB_SIEMENS_THANHDATELECTRIC_DB
+SHEET_DB_ID,
+GITHUB_OWNER,thanhdatledtdl-cell
+GITHUB_REPO_NAME,siemens-thanhdatelectric
+GITHUB_REPO,thanhdatledtdl-cell/siemens-thanhdatelectric
+GITHUB_BRANCH,main
+GITHUB_PAGES_URL,https://thanhdatledtdl-cell.github.io/siemens-thanhdatelectric/
+R2_BUCKET,tdl-images
+R2_PREFIX,kho-anh-tdl/siemens-thanhdatelectric/
+R2_PUBLIC_BASE,

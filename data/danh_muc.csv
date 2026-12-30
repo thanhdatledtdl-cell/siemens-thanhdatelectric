@@ -1,0 +1,13 @@
+Slug,Ten_danh_muc,Mo_ta,Thu_tu,Trang_thai
+mcb,"MCB Siemens 5SL, 5SY","Aptomat tép MCB Siemens dòng 5SL, 5SY bảo vệ quá tải, ngắn mạch cho tủ điện công nghiệp và dân dụng.",1,Dang
+elcb,"RCCB, RCBO chống rò Siemens 5SV, 5SU","Thiết bị chống rò RCCB, RCBO Siemens dòng 5SV, 5SU bảo vệ người và chống cháy do rò điện.",2,Dang
+mccb,MCCB Siemens 3VA,"Aptomat khối MCCB Siemens dòng 3VA cho tủ tổng, tủ phân phối nhà xưởng.",3,Dang
+acb,ACB Siemens 3WL,"Máy cắt không khí ACB Siemens dòng 3WL cho tủ MSB dòng lớn, bảo vệ chọn lọc hệ thống điện nhà máy.",4,Dang
+contactor,Contactor Siemens SIRIUS 3RT,Khởi động từ contactor Siemens SIRIUS 3RT điều khiển động cơ và tải công nghiệp.,5,Dang
+relay-nhiet,Relay nhiệt Siemens SIRIUS 3RU,"Relay nhiệt Siemens SIRIUS 3RU bảo vệ quá tải động cơ, lắp kèm contactor 3RT.",6,Dang
+bien-tan,"Biến tần Siemens SINAMICS V20, G120","Biến tần Siemens SINAMICS V20, G120 điều khiển tốc độ động cơ bơm, quạt, băng tải, máy công nghiệp.",7,Dang
+plc,"PLC Siemens SIMATIC S7-1200, LOGO!","PLC Siemens SIMATIC S7-1200 và LOGO! cho tự động hóa máy, băng tải, tủ điều khiển nhà xưởng.",8,Dang
+hmi,Màn hình HMI Siemens SIMATIC KTP,"Màn hình cảm ứng HMI Siemens SIMATIC KTP giám sát, vận hành máy và dây chuyền sản xuất.",9,Dang
+servo,Servo Siemens SINAMICS V90,"Servo drive Siemens SINAMICS V90 cho máy đóng gói, cấp liệu, định vị chính xác.",10,Dang
+bao-ve-dong-co,Khởi động mềm Siemens SIRIUS 3RW,"Khởi động mềm Siemens SIRIUS 3RW giảm dòng khởi động, bảo vệ động cơ và cơ cấu truyền động.",11,Dang
+phu-kien,"Nút nhấn, đèn báo Siemens SIRIUS 3SU","Nút nhấn, đèn báo Siemens SIRIUS ACT 3SU cho tủ điều khiển và bảng vận hành máy.",12,Dang
