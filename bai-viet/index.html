@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<title>Bài viết kỹ thuật thiết bị điện Siemens | Thành Đạt Electric</title><meta name="description" content="Hướng dẫn chọn MCB, MCCB, contactor, biến tần, PLC Siemens và an toàn tủ điện công nghiệp.">
+<link rel="canonical" href="https://siemens.thanhdatelectric.com/bai-viet/">
+<meta property="og:title" content="Bài viết kỹ thuật thiết bị điện Siemens | Thành Đạt Electric"><meta property="og:description" content="Hướng dẫn chọn MCB, MCCB, contactor, biến tần, PLC Siemens và an toàn tủ điện công nghiệp.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://siemens.thanhdatelectric.com/bai-viet/">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:'Be Vietnam Pro',Arial,Helvetica,sans-serif;color:#17202a;line-height:1.6;background:#fff}
+a{color:#a50d26;text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header.site{background:#fff;border-bottom:3px solid #c8102e;position:sticky;top:0;z-index:50}
+.header-in{display:flex;align-items:center;gap:18px;padding:12px 16px;max-width:1180px;margin:0 auto}
+.logo{font-size:22px;font-weight:800;color:#0a2a4a;white-space:nowrap}.logo span{color:#c8102e}
+nav.main{display:flex;gap:14px;flex-wrap:wrap;margin-left:auto}nav.main a{color:#17202a;font-weight:600;font-size:15px}
+.menu-btn{display:none;margin-left:auto;background:#0a2a4a;color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:18px;cursor:pointer}
+.hero{background:linear-gradient(120deg,#0a2a4a,#5b6b7a);color:#fff;padding:44px 0}
+.hero h1{font-size:34px;margin:0 0 10px;line-height:1.25}.hero p{max-width:760px;margin:0}
+h1{font-size:30px;line-height:1.3;color:#0a2a4a}h2{color:#0a2a4a;margin-top:28px}
+.breadcrumb{font-size:14px;color:#5b6b7a;padding:14px 0 0}.breadcrumb a{color:#5b6b7a}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:20px 0}
+.card{border:1px solid #dfe6ec;border-radius:10px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.card img{width:100%;height:190px;object-fit:contain;background:#f7f9fa;padding:10px}
+.card .cbody{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:16px;margin:0;line-height:1.4;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.sku{font-size:13px;color:#5b6b7a}.price{font-weight:800;color:#c0392b;margin-top:auto}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}
+.cat-card{border:1px solid #dfe6ec;border-left:5px solid #c8102e;border-radius:8px;padding:14px;background:#fbfbfc}
+.cat-card h3{margin:0 0 6px;font-size:17px}.cat-card p{margin:0;font-size:14px;color:#445}
+.product{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:20px 0;align-items:start}
+.product .pimg{border:1px solid #dfe6ec;border-radius:10px;background:#fff;text-align:center;padding:12px;height:fit-content}
+.product .pimg img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;margin:0 auto}
+table.spec{width:100%;border-collapse:collapse;margin:14px 0}table.spec th,table.spec td{border:1px solid #dfe6ec;padding:9px 12px;text-align:left;vertical-align:top}
+table.spec th{background:#f3f4f6;width:34%}
+.faq details{border:1px solid #dfe6ec;border-radius:8px;padding:12px 16px;margin:10px 0;background:#fbfbfc}
+.faq summary{font-weight:700;cursor:pointer;color:#0a2a4a}
+.cta-set{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:34px 0}
+.cta-set a{display:block;text-align:center;color:#fff;font-weight:800;font-size:18px;padding:16px 10px;border-radius:10px}
+.cta-zalo{background:#0068ff}.cta-call{background:#c0392b}.cta-ai{background:#0a2a4a}
+.cat-nav{background:#f3f4f6;border-top:1px solid #dfe6ec;padding:22px 0}.cat-nav ul{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+footer.site{background:#0a2a4a;color:#dbe7f3;padding:36px 0 24px}footer.site a{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:26px}footer.site h3{color:#fff;margin-top:0}
+.article-hero{width:100%;max-height:420px;object-fit:contain;background:#f7f9fa;border-radius:10px;padding:12px}
+.video{max-width:800px;margin:22px auto;aspect-ratio:16/9}.video iframe{width:100%;height:100%;border:0;border-radius:10px}
+.meta{color:#5b6b7a;font-size:14px}
+@media(max-width:820px){
+ .menu-btn{display:block}nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:14px 18px;border-bottom:3px solid #c8102e}
+ nav.main.open{display:flex}.grid{grid-template-columns:repeat(2,1fr)}.cat-grid{grid-template-columns:1fr}
+ .product{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}.cta-set{grid-template-columns:1fr}
+ .hero h1{font-size:26px}h1{font-size:24px}.card img{height:140px}body{overflow-x:hidden}
+}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://siemens.thanhdatelectric.com/"}, {"@type": "ListItem", "position": 2, "name": "Bài viết", "item": "https://siemens.thanhdatelectric.com/bai-viet/"}]}</script></head>
+<body>
+<header class="site"><div class="header-in">
+<a class="logo" href="/">Thành Đạt <span>Electric</span></a>
+<button class="menu-btn" aria-label="Mở menu" onclick="document.getElementById('mainnav').classList.toggle('open')">☰</button>
+<nav class="main" id="mainnav">
+<a href="/">Trang chủ</a><a href="/san-pham/">Sản phẩm</a><a href="/bai-viet/">Bài viết</a><a href="/lien-he/">Liên hệ</a>
+</nav></div></header>
+<main class="wrap"><nav class="breadcrumb" aria-label="breadcrumb"><a href="/">Trang chủ</a> › <span>Bài viết</span></nav><h1>Bài viết kỹ thuật điện công nghiệp</h1><p>Kiến thức chọn và lắp đặt thiết bị điện Siemens cho nhà xưởng, tủ điện và máy công nghiệp.</p><div class="grid"><article class="card"><a href="/bai-viet/cach-chon-3rt2026-1ap00-dung-tai-cho-tu-dien-cong-nghiep/"><img src="/images/siemens-3rt2026-1ap00.svg" alt="Cách chọn 3RT2026-1AP00 đúng tải cho tủ điện công nghiệp - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/cach-chon-3rt2026-1ap00-dung-tai-cho-tu-dien-cong-nghiep/">Cách chọn 3RT2026-1AP00 đúng tải cho tủ điện công nghiệp</a></h3>
+<div class="sku">Contactor Siemens SIRIUS 3RT · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/3rt2026-1ap00-dung-cho-ung-dung-nao-khi-nao-nen-chon/"><img src="/images/siemens-3rt2026-1ap00.svg" alt="3RT2026-1AP00 dùng cho ứng dụng nào, khi nào nên chọn - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/3rt2026-1ap00-dung-cho-ung-dung-nao-khi-nao-nen-chon/">3RT2026-1AP00 dùng cho ứng dụng nào, khi nào nên chọn</a></h3>
+<div class="sku">Contactor Siemens SIRIUS 3RT · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/loi-thuong-gap-khi-lap-va-van-hanh-3rt2026-1ap00/"><img src="/images/siemens-3rt2026-1ap00.svg" alt="Lỗi thường gặp khi lắp và vận hành 3RT2026-1AP00 - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/loi-thuong-gap-khi-lap-va-van-hanh-3rt2026-1ap00/">Lỗi thường gặp khi lắp và vận hành 3RT2026-1AP00</a></h3>
+<div class="sku">Contactor Siemens SIRIUS 3RT · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/so-sanh-3rt2026-1ap00-voi-ma-lan-can-cung-dong-siemens/"><img src="/images/siemens-3rt2026-1ap00.svg" alt="So sánh 3RT2026-1AP00 với mã lân cận cùng dòng Siemens - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/so-sanh-3rt2026-1ap00-voi-ma-lan-can-cung-dong-siemens/">So sánh 3RT2026-1AP00 với mã lân cận cùng dòng Siemens</a></h3>
+<div class="sku">Contactor Siemens SIRIUS 3RT · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/checklist-kiem-tra-3rt2026-1ap00-truoc-khi-dat-hang-va-nghiem-thu/"><img src="/images/siemens-3rt2026-1ap00.svg" alt="Checklist kiểm tra 3RT2026-1AP00 trước khi đặt hàng và nghiệm thu - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/checklist-kiem-tra-3rt2026-1ap00-truoc-khi-dat-hang-va-nghiem-thu/">Checklist kiểm tra 3RT2026-1AP00 trước khi đặt hàng và nghiệm thu</a></h3>
+<div class="sku">Contactor Siemens SIRIUS 3RT · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/bao-gia-3rt2026-1ap00-tai-ha-dong-ha-noi-va-giao-toan-quoc/"><img src="/images/siemens-3rt2026-1ap00.svg" alt="Báo giá 3RT2026-1AP00 tại Hà Đông, Hà Nội và giao toàn quốc - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/bao-gia-3rt2026-1ap00-tai-ha-dong-ha-noi-va-giao-toan-quoc/">Báo giá 3RT2026-1AP00 tại Hà Đông, Hà Nội và giao toàn quốc</a></h3>
+<div class="sku">Contactor Siemens SIRIUS 3RT · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/cach-chon-3va1110-3ed32-0aa0-dung-tai-cho-tu-dien-cong-nghiep/"><img src="/images/siemens-3va1110-3ed32-0aa0.svg" alt="Cách chọn 3VA1110-3ED32-0AA0 đúng tải cho tủ điện công nghiệp - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/cach-chon-3va1110-3ed32-0aa0-dung-tai-cho-tu-dien-cong-nghiep/">Cách chọn 3VA1110-3ED32-0AA0 đúng tải cho tủ điện công nghiệp</a></h3>
+<div class="sku">MCCB Siemens 3VA · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/3va1110-3ed32-0aa0-dung-cho-ung-dung-nao-khi-nao-nen-chon/"><img src="/images/siemens-3va1110-3ed32-0aa0.svg" alt="3VA1110-3ED32-0AA0 dùng cho ứng dụng nào, khi nào nên chọn - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/3va1110-3ed32-0aa0-dung-cho-ung-dung-nao-khi-nao-nen-chon/">3VA1110-3ED32-0AA0 dùng cho ứng dụng nào, khi nào nên chọn</a></h3>
+<div class="sku">MCCB Siemens 3VA · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/loi-thuong-gap-khi-lap-va-van-hanh-3va1110-3ed32-0aa0/"><img src="/images/siemens-3va1110-3ed32-0aa0.svg" alt="Lỗi thường gặp khi lắp và vận hành 3VA1110-3ED32-0AA0 - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/loi-thuong-gap-khi-lap-va-van-hanh-3va1110-3ed32-0aa0/">Lỗi thường gặp khi lắp và vận hành 3VA1110-3ED32-0AA0</a></h3>
+<div class="sku">MCCB Siemens 3VA · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/so-sanh-3va1110-3ed32-0aa0-voi-ma-lan-can-cung-dong-siemens/"><img src="/images/siemens-3va1110-3ed32-0aa0.svg" alt="So sánh 3VA1110-3ED32-0AA0 với mã lân cận cùng dòng Siemens - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/so-sanh-3va1110-3ed32-0aa0-voi-ma-lan-can-cung-dong-siemens/">So sánh 3VA1110-3ED32-0AA0 với mã lân cận cùng dòng Siemens</a></h3>
+<div class="sku">MCCB Siemens 3VA · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/checklist-kiem-tra-3va1110-3ed32-0aa0-truoc-khi-dat-hang-va-nghiem-thu/"><img src="/images/siemens-3va1110-3ed32-0aa0.svg" alt="Checklist kiểm tra 3VA1110-3ED32-0AA0 trước khi đặt hàng và nghiệm thu - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/checklist-kiem-tra-3va1110-3ed32-0aa0-truoc-khi-dat-hang-va-nghiem-thu/">Checklist kiểm tra 3VA1110-3ED32-0AA0 trước khi đặt hàng và nghiệm thu</a></h3>
+<div class="sku">MCCB Siemens 3VA · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/bao-gia-3va1110-3ed32-0aa0-tai-ha-dong-ha-noi-va-giao-toan-quoc/"><img src="/images/siemens-3va1110-3ed32-0aa0.svg" alt="Báo giá 3VA1110-3ED32-0AA0 tại Hà Đông, Hà Nội và giao toàn quốc - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/bao-gia-3va1110-3ed32-0aa0-tai-ha-dong-ha-noi-va-giao-toan-quoc/">Báo giá 3VA1110-3ED32-0AA0 tại Hà Đông, Hà Nội và giao toàn quốc</a></h3>
+<div class="sku">MCCB Siemens 3VA · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/cach-chon-6sl3210-5bb17-5uv0-dung-tai-cho-tu-dien-cong-nghiep/"><img src="/images/siemens-6sl3210-5bb17-5uv0.svg" alt="Cách chọn 6SL3210-5BB17-5UV0 đúng tải cho tủ điện công nghiệp - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/cach-chon-6sl3210-5bb17-5uv0-dung-tai-cho-tu-dien-cong-nghiep/">Cách chọn 6SL3210-5BB17-5UV0 đúng tải cho tủ điện công nghiệp</a></h3>
+<div class="sku">Biến tần Siemens SINAMICS V20, G120 · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/6sl3210-5bb17-5uv0-dung-cho-ung-dung-nao-khi-nao-nen-chon/"><img src="/images/siemens-6sl3210-5bb17-5uv0.svg" alt="6SL3210-5BB17-5UV0 dùng cho ứng dụng nào, khi nào nên chọn - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/6sl3210-5bb17-5uv0-dung-cho-ung-dung-nao-khi-nao-nen-chon/">6SL3210-5BB17-5UV0 dùng cho ứng dụng nào, khi nào nên chọn</a></h3>
+<div class="sku">Biến tần Siemens SINAMICS V20, G120 · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/loi-thuong-gap-khi-lap-va-van-hanh-6sl3210-5bb17-5uv0/"><img src="/images/siemens-6sl3210-5bb17-5uv0.svg" alt="Lỗi thường gặp khi lắp và vận hành 6SL3210-5BB17-5UV0 - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/loi-thuong-gap-khi-lap-va-van-hanh-6sl3210-5bb17-5uv0/">Lỗi thường gặp khi lắp và vận hành 6SL3210-5BB17-5UV0</a></h3>
+<div class="sku">Biến tần Siemens SINAMICS V20, G120 · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/so-sanh-6sl3210-5bb17-5uv0-voi-ma-lan-can-cung-dong-siemens/"><img src="/images/siemens-6sl3210-5bb17-5uv0.svg" alt="So sánh 6SL3210-5BB17-5UV0 với mã lân cận cùng dòng Siemens - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/so-sanh-6sl3210-5bb17-5uv0-voi-ma-lan-can-cung-dong-siemens/">So sánh 6SL3210-5BB17-5UV0 với mã lân cận cùng dòng Siemens</a></h3>
+<div class="sku">Biến tần Siemens SINAMICS V20, G120 · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/checklist-kiem-tra-6sl3210-5bb17-5uv0-truoc-khi-dat-hang-va-nghiem-thu/"><img src="/images/siemens-6sl3210-5bb17-5uv0.svg" alt="Checklist kiểm tra 6SL3210-5BB17-5UV0 trước khi đặt hàng và nghiệm thu - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/checklist-kiem-tra-6sl3210-5bb17-5uv0-truoc-khi-dat-hang-va-nghiem-thu/">Checklist kiểm tra 6SL3210-5BB17-5UV0 trước khi đặt hàng và nghiệm thu</a></h3>
+<div class="sku">Biến tần Siemens SINAMICS V20, G120 · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/bao-gia-6sl3210-5bb17-5uv0-tai-ha-dong-ha-noi-va-giao-toan-quoc/"><img src="/images/siemens-6sl3210-5bb17-5uv0.svg" alt="Báo giá 6SL3210-5BB17-5UV0 tại Hà Đông, Hà Nội và giao toàn quốc - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/bao-gia-6sl3210-5bb17-5uv0-tai-ha-dong-ha-noi-va-giao-toan-quoc/">Báo giá 6SL3210-5BB17-5UV0 tại Hà Đông, Hà Nội và giao toàn quốc</a></h3>
+<div class="sku">Biến tần Siemens SINAMICS V20, G120 · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/cach-chon-6es7214-1ag40-0xb0-dung-tai-cho-tu-dien-cong-nghiep/"><img src="/images/siemens-6es7214-1ag40-0xb0.svg" alt="Cách chọn 6ES7214-1AG40-0XB0 đúng tải cho tủ điện công nghiệp - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/cach-chon-6es7214-1ag40-0xb0-dung-tai-cho-tu-dien-cong-nghiep/">Cách chọn 6ES7214-1AG40-0XB0 đúng tải cho tủ điện công nghiệp</a></h3>
+<div class="sku">PLC Siemens SIMATIC S7-1200, LOGO! · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/6es7214-1ag40-0xb0-dung-cho-ung-dung-nao-khi-nao-nen-chon/"><img src="/images/siemens-6es7214-1ag40-0xb0.svg" alt="6ES7214-1AG40-0XB0 dùng cho ứng dụng nào, khi nào nên chọn - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/6es7214-1ag40-0xb0-dung-cho-ung-dung-nao-khi-nao-nen-chon/">6ES7214-1AG40-0XB0 dùng cho ứng dụng nào, khi nào nên chọn</a></h3>
+<div class="sku">PLC Siemens SIMATIC S7-1200, LOGO! · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/loi-thuong-gap-khi-lap-va-van-hanh-6es7214-1ag40-0xb0/"><img src="/images/siemens-6es7214-1ag40-0xb0.svg" alt="Lỗi thường gặp khi lắp và vận hành 6ES7214-1AG40-0XB0 - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/loi-thuong-gap-khi-lap-va-van-hanh-6es7214-1ag40-0xb0/">Lỗi thường gặp khi lắp và vận hành 6ES7214-1AG40-0XB0</a></h3>
+<div class="sku">PLC Siemens SIMATIC S7-1200, LOGO! · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/so-sanh-6es7214-1ag40-0xb0-voi-ma-lan-can-cung-dong-siemens/"><img src="/images/siemens-6es7214-1ag40-0xb0.svg" alt="So sánh 6ES7214-1AG40-0XB0 với mã lân cận cùng dòng Siemens - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/so-sanh-6es7214-1ag40-0xb0-voi-ma-lan-can-cung-dong-siemens/">So sánh 6ES7214-1AG40-0XB0 với mã lân cận cùng dòng Siemens</a></h3>
+<div class="sku">PLC Siemens SIMATIC S7-1200, LOGO! · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/checklist-kiem-tra-6es7214-1ag40-0xb0-truoc-khi-dat-hang-va-nghiem-thu/"><img src="/images/siemens-6es7214-1ag40-0xb0.svg" alt="Checklist kiểm tra 6ES7214-1AG40-0XB0 trước khi đặt hàng và nghiệm thu - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/checklist-kiem-tra-6es7214-1ag40-0xb0-truoc-khi-dat-hang-va-nghiem-thu/">Checklist kiểm tra 6ES7214-1AG40-0XB0 trước khi đặt hàng và nghiệm thu</a></h3>
+<div class="sku">PLC Siemens SIMATIC S7-1200, LOGO! · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/bao-gia-6es7214-1ag40-0xb0-tai-ha-dong-ha-noi-va-giao-toan-quoc/"><img src="/images/siemens-6es7214-1ag40-0xb0.svg" alt="Báo giá 6ES7214-1AG40-0XB0 tại Hà Đông, Hà Nội và giao toàn quốc - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/bao-gia-6es7214-1ag40-0xb0-tai-ha-dong-ha-noi-va-giao-toan-quoc/">Báo giá 6ES7214-1AG40-0XB0 tại Hà Đông, Hà Nội và giao toàn quốc</a></h3>
+<div class="sku">PLC Siemens SIMATIC S7-1200, LOGO! · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/cach-chon-5sl6216-7-dung-tai-cho-tu-dien-cong-nghiep/"><img src="/images/siemens-5sl6216-7.svg" alt="Cách chọn 5SL6216-7 đúng tải cho tủ điện công nghiệp - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/cach-chon-5sl6216-7-dung-tai-cho-tu-dien-cong-nghiep/">Cách chọn 5SL6216-7 đúng tải cho tủ điện công nghiệp</a></h3>
+<div class="sku">MCB Siemens 5SL, 5SY · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/5sl6216-7-dung-cho-ung-dung-nao-khi-nao-nen-chon/"><img src="/images/siemens-5sl6216-7.svg" alt="5SL6216-7 dùng cho ứng dụng nào, khi nào nên chọn - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/5sl6216-7-dung-cho-ung-dung-nao-khi-nao-nen-chon/">5SL6216-7 dùng cho ứng dụng nào, khi nào nên chọn</a></h3>
+<div class="sku">MCB Siemens 5SL, 5SY · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/loi-thuong-gap-khi-lap-va-van-hanh-5sl6216-7/"><img src="/images/siemens-5sl6216-7.svg" alt="Lỗi thường gặp khi lắp và vận hành 5SL6216-7 - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/loi-thuong-gap-khi-lap-va-van-hanh-5sl6216-7/">Lỗi thường gặp khi lắp và vận hành 5SL6216-7</a></h3>
+<div class="sku">MCB Siemens 5SL, 5SY · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/so-sanh-5sl6216-7-voi-ma-lan-can-cung-dong-siemens/"><img src="/images/siemens-5sl6216-7.svg" alt="So sánh 5SL6216-7 với mã lân cận cùng dòng Siemens - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/so-sanh-5sl6216-7-voi-ma-lan-can-cung-dong-siemens/">So sánh 5SL6216-7 với mã lân cận cùng dòng Siemens</a></h3>
+<div class="sku">MCB Siemens 5SL, 5SY · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/checklist-kiem-tra-5sl6216-7-truoc-khi-dat-hang-va-nghiem-thu/"><img src="/images/siemens-5sl6216-7.svg" alt="Checklist kiểm tra 5SL6216-7 trước khi đặt hàng và nghiệm thu - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/checklist-kiem-tra-5sl6216-7-truoc-khi-dat-hang-va-nghiem-thu/">Checklist kiểm tra 5SL6216-7 trước khi đặt hàng và nghiệm thu</a></h3>
+<div class="sku">MCB Siemens 5SL, 5SY · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/bao-gia-5sl6216-7-tai-ha-dong-ha-noi-va-giao-toan-quoc/"><img src="/images/siemens-5sl6216-7.svg" alt="Báo giá 5SL6216-7 tại Hà Đông, Hà Nội và giao toàn quốc - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/bao-gia-5sl6216-7-tai-ha-dong-ha-noi-va-giao-toan-quoc/">Báo giá 5SL6216-7 tại Hà Đông, Hà Nội và giao toàn quốc</a></h3>
+<div class="sku">MCB Siemens 5SL, 5SY · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/cach-chon-mcb-siemens-cho-tu-dien-cong-nghiep/"><img src="/images/siemens-5sl6216-7.svg" alt="Cách chọn MCB Siemens cho tủ điện công nghiệp - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/cach-chon-mcb-siemens-cho-tu-dien-cong-nghiep/">Cách chọn MCB Siemens cho tủ điện công nghiệp</a></h3>
+<div class="sku">MCB Siemens 5SL, 5SY · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/cach-chon-mccb-siemens-theo-phu-tai-nha-xuong/"><img src="/images/siemens-3va1110-3ed32-0aa0.svg" alt="Cách chọn MCCB Siemens theo phụ tải nhà xưởng - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/cach-chon-mccb-siemens-theo-phu-tai-nha-xuong/">Cách chọn MCCB Siemens theo phụ tải nhà xưởng</a></h3>
+<div class="sku">MCCB Siemens 3VA · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/phan-biet-mcb-mccb-va-acb-siemens-trong-tu-phan-phoi/"><img src="/images/siemens-3va1110-3ed32-0aa0.svg" alt="Phân biệt MCB, MCCB và ACB Siemens trong tủ phân phối - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/phan-biet-mcb-mccb-va-acb-siemens-trong-tu-phan-phoi/">Phân biệt MCB, MCCB và ACB Siemens trong tủ phân phối</a></h3>
+<div class="sku">MCCB Siemens 3VA · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/cach-chon-contactor-siemens-theo-dong-co/"><img src="/images/siemens-3rt2026-1ap00.svg" alt="Cách chọn contactor Siemens theo động cơ - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/cach-chon-contactor-siemens-theo-dong-co/">Cách chọn contactor Siemens theo động cơ</a></h3>
+<div class="sku">Contactor Siemens SIRIUS 3RT · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/chon-relay-nhiet-siemens-lap-kem-contactor/"><img src="/images/siemens-3ru2126-4ab0.svg" alt="Chọn relay nhiệt Siemens lắp kèm contactor - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/chon-relay-nhiet-siemens-lap-kem-contactor/">Chọn relay nhiệt Siemens lắp kèm contactor</a></h3>
+<div class="sku">Relay nhiệt Siemens SIRIUS 3RU · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/khoi-dong-sao-tam-giac-bang-contactor-siemens-can-luu-y-gi/"><img src="/images/siemens-3rt2026-1ap00.svg" alt="Khởi động sao tam giác bằng contactor Siemens cần lưu ý gì - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/khoi-dong-sao-tam-giac-bang-contactor-siemens-can-luu-y-gi/">Khởi động sao tam giác bằng contactor Siemens cần lưu ý gì</a></h3>
+<div class="sku">Contactor Siemens SIRIUS 3RT · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/cach-chon-bien-tan-siemens-cho-bom-quat-bang-tai/"><img src="/images/siemens-6sl3210-5bb17-5uv0.svg" alt="Cách chọn biến tần Siemens cho bơm, quạt, băng tải - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/cach-chon-bien-tan-siemens-cho-bom-quat-bang-tai/">Cách chọn biến tần Siemens cho bơm, quạt, băng tải</a></h3>
+<div class="sku">Biến tần Siemens SINAMICS V20, G120 · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/so-sanh-cac-dong-bien-tan-siemens-pho-bien-tai-viet-nam/"><img src="/images/siemens-6sl3210-5bb17-5uv0.svg" alt="So sánh các dòng biến tần Siemens phổ biến tại Việt Nam - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/so-sanh-cac-dong-bien-tan-siemens-pho-bien-tai-viet-nam/">So sánh các dòng biến tần Siemens phổ biến tại Việt Nam</a></h3>
+<div class="sku">Biến tần Siemens SINAMICS V20, G120 · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/bien-tan-siemens-cho-hvac-va-he-thong-bom-nuoc/"><img src="/images/siemens-6sl3210-5bb17-5uv0.svg" alt="Biến tần Siemens cho HVAC và hệ thống bơm nước - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/bien-tan-siemens-cho-hvac-va-he-thong-bom-nuoc/">Biến tần Siemens cho HVAC và hệ thống bơm nước</a></h3>
+<div class="sku">Biến tần Siemens SINAMICS V20, G120 · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/bien-tan-siemens-cho-may-nho-va-thiet-bi-oem/"><img src="/images/siemens-6sl3210-5bb17-5uv0.svg" alt="Biến tần Siemens cho máy nhỏ và thiết bị OEM - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/bien-tan-siemens-cho-may-nho-va-thiet-bi-oem/">Biến tần Siemens cho máy nhỏ và thiết bị OEM</a></h3>
+<div class="sku">Biến tần Siemens SINAMICS V20, G120 · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/cach-chon-plc-siemens-theo-so-diem-vao-ra/"><img src="/images/siemens-6es7214-1ag40-0xb0.svg" alt="Cách chọn PLC Siemens theo số điểm vào ra - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/cach-chon-plc-siemens-theo-so-diem-vao-ra/">Cách chọn PLC Siemens theo số điểm vào ra</a></h3>
+<div class="sku">PLC Siemens SIMATIC S7-1200, LOGO! · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/ket-noi-plc-siemens-voi-man-hinh-hmi-trong-tu-dieu-khien/"><img src="/images/siemens-6av2124-0gc01-0ax0.svg" alt="Kết nối PLC Siemens với màn hình HMI trong tủ điều khiển - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/ket-noi-plc-siemens-voi-man-hinh-hmi-trong-tu-dieu-khien/">Kết nối PLC Siemens với màn hình HMI trong tủ điều khiển</a></h3>
+<div class="sku">Màn hình HMI Siemens SIMATIC KTP · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/cach-chon-man-hinh-hmi-siemens-cho-may-cong-nghiep/"><img src="/images/siemens-6av2124-0gc01-0ax0.svg" alt="Cách chọn màn hình HMI Siemens cho máy công nghiệp - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/cach-chon-man-hinh-hmi-siemens-cho-may-cong-nghiep/">Cách chọn màn hình HMI Siemens cho máy công nghiệp</a></h3>
+<div class="sku">Màn hình HMI Siemens SIMATIC KTP · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/servo-siemens-dung-cho-may-dong-goi-va-dinh-vi/"><img src="/images/siemens-6sl3210-5fb10-1uf0.svg" alt="Servo Siemens dùng cho máy đóng gói và định vị - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/servo-siemens-dung-cho-may-dong-goi-va-dinh-vi/">Servo Siemens dùng cho máy đóng gói và định vị</a></h3>
+<div class="sku">Servo Siemens SINAMICS V90 · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/elcb-siemens-chong-ro-dien-chon-dong-ro-the-nao/"><img src="/images/siemens-5sv3342-6.svg" alt="ELCB Siemens chống rò điện chọn dòng rò thế nào - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/elcb-siemens-chong-ro-dien-chon-dong-ro-the-nao/">ELCB Siemens chống rò điện chọn dòng rò thế nào</a></h3>
+<div class="sku">RCCB, RCBO chống rò Siemens 5SV, 5SU · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/bao-ve-dong-co-siemens-relay-nhiet-va-khoi-dong-mem/"><img src="/images/siemens-3rw4026-1bb14.svg" alt="Bảo vệ động cơ Siemens: relay nhiệt và khởi động mềm - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/bao-ve-dong-co-siemens-relay-nhiet-va-khoi-dong-mem/">Bảo vệ động cơ Siemens: relay nhiệt và khởi động mềm</a></h3>
+<div class="sku">Khởi động mềm Siemens SIRIUS 3RW · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/phoi-hop-bao-ve-chon-loc-mcb-mccb-acb-siemens-trong-nha-xuong/"><img src="/images/siemens-3wl1116.svg" alt="Phối hợp bảo vệ chọn lọc MCB, MCCB, ACB Siemens trong nhà xưởng - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/phoi-hop-bao-ve-chon-loc-mcb-mccb-acb-siemens-trong-nha-xuong/">Phối hợp bảo vệ chọn lọc MCB, MCCB, ACB Siemens trong nhà xưởng</a></h3>
+<div class="sku">ACB Siemens 3WL · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/acb-siemens-cho-tu-msb-tieu-chi-chon-va-nghiem-thu/"><img src="/images/siemens-3wl1116.svg" alt="ACB Siemens cho tủ MSB: tiêu chí chọn và nghiệm thu - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/acb-siemens-cho-tu-msb-tieu-chi-chon-va-nghiem-thu/">ACB Siemens cho tủ MSB: tiêu chí chọn và nghiệm thu</a></h3>
+<div class="sku">ACB Siemens 3WL · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/nut-nhan-den-bao-siemens-cho-tu-dieu-khien-may/"><img src="/images/siemens-3su1000-1ab40-0aa0.svg" alt="Nút nhấn, đèn báo Siemens cho tủ điều khiển máy - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/nut-nhan-den-bao-siemens-cho-tu-dieu-khien-may/">Nút nhấn, đèn báo Siemens cho tủ điều khiển máy</a></h3>
+<div class="sku">Nút nhấn, đèn báo Siemens SIRIUS 3SU · 2026-12-30</div></div></article><article class="card"><a href="/bai-viet/quy-trinh-gui-ma-thiet-bi-siemens-de-bao-gia-dung-va-nhanh/"><img src="/images/siemens-3rt2026-1ap00.svg" alt="Quy trình gửi mã thiết bị Siemens để báo giá đúng và nhanh - thiết bị điện Siemens tại Thành Đạt Electric" loading="lazy"></a>
+<div class="cbody"><h3><a href="/bai-viet/quy-trinh-gui-ma-thiet-bi-siemens-de-bao-gia-dung-va-nhanh/">Quy trình gửi mã thiết bị Siemens để báo giá đúng và nhanh</a></h3>
+<div class="sku">Contactor Siemens SIRIUS 3RT · 2026-12-30</div></div></article></div>
+<section class="cta-set" aria-label="Liên hệ tư vấn">
+<a class="cta-zalo" href="https://zalo.me/0919931213">Nhắn Zalo</a>
+<a class="cta-call" href="tel:0919931213">Gọi ngay 0919931213</a>
+<a class="cta-ai" href="/lien-he/#chat-ai">Chat AI tư vấn</a>
+</section></main>
+<section class="cat-nav"><div class="wrap"><h2>Danh mục thiết bị điện Siemens</h2><ul><li><a href="/danh-muc/mcb/">MCB Siemens 5SL, 5SY</a></li><li><a href="/danh-muc/elcb/">RCCB, RCBO chống rò Siemens 5SV, 5SU</a></li><li><a href="/danh-muc/mccb/">MCCB Siemens 3VA</a></li><li><a href="/danh-muc/acb/">ACB Siemens 3WL</a></li><li><a href="/danh-muc/contactor/">Contactor Siemens SIRIUS 3RT</a></li><li><a href="/danh-muc/relay-nhiet/">Relay nhiệt Siemens SIRIUS 3RU</a></li><li><a href="/danh-muc/bien-tan/">Biến tần Siemens SINAMICS V20, G120</a></li><li><a href="/danh-muc/plc/">PLC Siemens SIMATIC S7-1200, LOGO!</a></li><li><a href="/danh-muc/hmi/">Màn hình HMI Siemens SIMATIC KTP</a></li><li><a href="/danh-muc/servo/">Servo Siemens SINAMICS V90</a></li><li><a href="/danh-muc/bao-ve-dong-co/">Khởi động mềm Siemens SIRIUS 3RW</a></li><li><a href="/danh-muc/phu-kien/">Nút nhấn, đèn báo Siemens SIRIUS 3SU</a></li></ul></div></section>
+<footer class="site"><div class="wrap footer-grid">
+<div><h3>Thành Đạt Electric</h3><p>Thiết bị điện công nghiệp Siemens: MCB 5SL, MCCB 3VA, ACB 3WL, contactor SIRIUS 3RT, biến tần SINAMICS, PLC SIMATIC S7-1200. Tư vấn theo mã hãng, báo giá theo số lượng.</p></div>
+<div><h3>Liên hệ</h3><p>Hotline/Zalo chính: <a href="tel:0919931213">0919931213</a> · Số phụ: <a href="tel:0986474671">0986474671</a></p><p>Website: siemens.thanhdatelectric.com</p><p>Khu vực phục vụ: Hà Đông, Hà Nội và giao hàng toàn quốc.</p></div>
+<div><h3>Danh mục chính</h3><ul><li><a href="/danh-muc/mcb/">MCB Siemens 5SL, 5SY</a></li><li><a href="/danh-muc/elcb/">RCCB, RCBO chống rò Siemens 5SV, 5SU</a></li><li><a href="/danh-muc/mccb/">MCCB Siemens 3VA</a></li><li><a href="/danh-muc/acb/">ACB Siemens 3WL</a></li><li><a href="/danh-muc/contactor/">Contactor Siemens SIRIUS 3RT</a></li><li><a href="/danh-muc/relay-nhiet/">Relay nhiệt Siemens SIRIUS 3RU</a></li><li><a href="/danh-muc/bien-tan/">Biến tần Siemens SINAMICS V20, G120</a></li><li><a href="/danh-muc/plc/">PLC Siemens SIMATIC S7-1200, LOGO!</a></li><li><a href="/danh-muc/hmi/">Màn hình HMI Siemens SIMATIC KTP</a></li><li><a href="/danh-muc/servo/">Servo Siemens SINAMICS V90</a></li><li><a href="/danh-muc/bao-ve-dong-co/">Khởi động mềm Siemens SIRIUS 3RW</a></li><li><a href="/danh-muc/phu-kien/">Nút nhấn, đèn báo Siemens SIRIUS 3SU</a></li></ul></div>
+</div></footer>
+</body></html>
